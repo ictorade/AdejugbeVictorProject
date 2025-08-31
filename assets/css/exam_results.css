@@ -1,0 +1,128 @@
+/* Result Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to top right, #f0f9ff, #e0f2fe);
+    padding: 2rem;
+    color: #1f2937;
+}
+
+.result-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.summary p {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+
+.correct {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.wrong {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.feedback-section {
+    margin-top: 2rem;
+}
+
+.feedback-section h3 {
+    color: #1e40af;
+    margin-bottom: 1rem;
+}
+
+.feedback-list {
+    padding-left: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.feedback-list li {
+    margin-bottom: 1.5rem;
+    background-color: #f9fafb;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Back Button */
+.btn-wrapper {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.btn-back {
+    display: inline-block;
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .result-container {
+        padding: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .summary p, .feedback-list {
+        font-size: 1rem;
+    }
+}
+
+.btn-print {
+    display: inline-block;
+    background-color: #10b981;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+.btn-print:hover {
+    background-color: #059669;
+}
+
+@media print {
+    .btn-print,
+    .btn-back {
+        display: none;
+    }
+}
+canvas#resultChart {
+    display: block;
+    margin: 2rem auto;
+    max-width: 400px;
+}

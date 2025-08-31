@@ -1,0 +1,115 @@
+/* Base styling */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to bottom right, #f0f9ff, #e0f2fe);
+    padding: 2rem;
+    color: #1f2937;
+}
+
+h2 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background-color: #3b82f6;
+    color: white;
+    padding: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+td {
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.95rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+td a {
+    text-decoration: none;
+    color: white;
+    background-color: #10b981;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+td a:hover {
+    background-color: #059669;
+}
+
+/* Percentage coloring */
+td:nth-child(4) {
+    font-weight: 600;
+}
+
+td:nth-child(4):after {
+    content: "%";
+}
+
+td:nth-child(4).high {
+    color: #16a34a;
+}
+
+td:nth-child(4).medium {
+    color: #eab308;
+}
+
+td:nth-child(4).low {
+    color: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    tr {
+        background: white;
+        margin-bottom: 1rem;
+        border-radius: 8px;
+        padding: 1rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    td {
+        text-align: right;
+        padding: 0.6rem 1rem;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 1rem;
+        top: 0.6rem;
+        font-weight: 600;
+        color: #6b7280;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+    }
+}

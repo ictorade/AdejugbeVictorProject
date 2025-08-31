@@ -1,0 +1,125 @@
+ body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f9fafb;
+            padding: 2rem;
+            color: #1f2937;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #1e40af;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            background-color: #3b82f6;
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #2563eb;
+        }
+
+        form {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        input[type="text"] {
+            padding: 0.6rem;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button[type="submit"] {
+            padding: 0.6rem 1rem;
+            margin-left: 8px;
+            background-color: #10b981;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #059669;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        th {
+            background-color: #f3f4f6;
+        }
+
+        td a {
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        a[href*="edit_student"] {
+            color: #2563eb;
+        }
+
+        a[href*="delete_student"] {
+            color: #dc2626;
+        }
+
+        @media (max-width: 768px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            thead {
+                display: none;
+            }
+
+            tr {
+                margin-bottom: 1.5rem;
+                background: white;
+                border-radius: 10px;
+                padding: 1rem;
+            }
+
+            td {
+                display: flex;
+                justify-content: space-between;
+                padding: 0.5rem 1rem;
+                border: none;
+                border-bottom: 1px solid #f3f4f6;
+            }
+
+            td::before {
+                content: attr(data-label);
+                font-weight: bold;
+                color: #6b7280;
+            }
+        }

@@ -1,0 +1,117 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to bottom right, #f0f9ff, #e0f2fe);
+    padding: 2rem;
+    color: #1f2937;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #1e3a8a;
+    margin-bottom: 2rem;
+}
+
+.filters {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    margin-bottom: 2rem;
+}
+
+.filters label {
+    font-weight: 600;
+    margin-right: 1.5rem;
+    display: inline-block;
+}
+
+.filters select,
+.filters input[type="date"] {
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-left: 0.5rem;
+}
+
+.filters button {
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    margin-left: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background-color: #2563eb;
+}
+
+canvas {
+    background: white;
+    border-radius: 12px;
+    padding: 1rem;
+    margin: 1rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin-top: 2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background-color: #3b82f6;
+    color: white;
+    padding: 1rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 1rem;
+    text-align: center;
+    border-top: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+    background-color: #f0f9ff;
+}
+
+td:nth-child(7) {
+    font-weight: bold;
+}
+
+td:nth-child(7).high {
+    color: #16a34a;
+}
+td:nth-child(7).medium {
+    color: #f59e0b;
+}
+td:nth-child(7).low {
+    color: #dc2626;
+}
+
+/* Responsive Chart Layout */
+@media (max-width: 768px) {
+    .filters label, .filters select, .filters input, .filters button {
+        display: block;
+        margin: 0.5rem 0;
+    }
+
+    div[style*="display: flex"] {
+        flex-direction: column;
+    }
+
+    canvas {
+        width: 100% !important;
+    }
+}

@@ -1,0 +1,127 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to bottom right, #f0f9ff, #e0f2fe);
+    color: #1f2937;
+    padding: 2rem;
+}
+
+.review-container {
+    max-width: 700px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #1e3a8a;
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar-container {
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 12px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #10b981;
+    transition: width 0.4s ease-in-out;
+}
+
+.question-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.question-list li {
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+    background: #f9fafb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.badge {
+    padding: 0.4rem 0.8rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-right: auto;
+    margin-left: 0.5rem;
+}
+
+.answered {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.unanswered {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.flagged {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.edit-link {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.edit-link:hover {
+    color: #1d4ed8;
+}
+
+.submit-wrapper {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+button[type="submit"] {
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.9rem 1.8rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .question-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .badge {
+        margin: 0.5rem 0 0 0;
+    }
+}

@@ -1,0 +1,123 @@
+/* Exam Review Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to bottom right, #f0f9ff, #e0f2fe);
+    color: #1f2937;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.review-container {
+    background: white;
+    padding: 2rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    max-width: 600px;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #1e3a8a;
+    margin-bottom: 1.5rem;
+}
+
+.summary p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.correct {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.wrong {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+/* Back Button */
+.btn-group {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.btn-back {
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.8rem 1.6rem;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(59, 130, 246, 0.25);
+    transition: background-color 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .review-container {
+        padding: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .summary p {
+        font-size: 1rem;
+    }
+}
+
+/* Score Badge Animation */
+.score-badge {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.badge-circle {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+    animation: popIn 1s ease forwards;
+    transform: scale(0);
+}
+
+.rank-label {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1e3a8a;
+}
+
+/* Chart Style */
+canvas#resultChart {
+    display: block;
+    margin: 2rem auto;
+    max-width: 400px;
+}
+
+/* Animation */
+@keyframes popIn {
+    to {
+        transform: scale(1);
+    }
+}

@@ -1,0 +1,95 @@
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8fafc;
+            padding: 2rem;
+            color: #1f2937;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 1.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            list-style: none;
+            padding: 0;
+            margin-bottom: 2rem;
+        }
+
+        nav ul li a {
+            padding: 10px 15px;
+            text-decoration: none;
+            background-color: #3b82f6;
+            color: white;
+            border-radius: 6px;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #2563eb;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 14px 16px;
+            text-align: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        thead {
+            background-color: #1d4ed8;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        a.delete-link {
+            color: #ef4444;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a.delete-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            th {
+                display: none;
+            }
+
+            td {
+                padding: 10px;
+                position: relative;
+                text-align: right;
+                border-bottom: 1px solid #ddd;
+            }
+
+            td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 10px;
+                top: 10px;
+                font-weight: bold;
+                color: #6b7280;
+                text-align: left;
+            }
+        }

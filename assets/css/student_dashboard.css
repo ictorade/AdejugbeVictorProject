@@ -1,0 +1,153 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f3f4f6, #e0f2fe);
+    color: #333;
+    padding: 2rem;
+    line-height: 1.6;
+}
+
+/* Welcome Header */
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #1e3a8a;
+    text-align: center;
+}
+
+/* Instructions Box */
+.instructions {
+    background-color: #ffffff;
+    border-left: 5px solid #2563eb;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    max-width: 700px;
+    margin: 1rem auto;
+    transition: all 0.3s ease-in-out;
+}
+
+.instructions h3 {
+    color: #111827;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.instructions ul {
+    list-style: none;
+    padding-left: 1rem;
+}
+
+.instructions ul li {
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+}
+
+.instructions strong {
+    color: #000000;
+}
+
+.instructions p {
+    margin-top: 1rem;
+    font-weight: 500;
+    color: #1f2937;
+}
+
+/* Start Button */
+form {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+button[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    font-size: 1.1rem;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    box-shadow: 0 2px 10px rgba(37, 99, 235, 0.3);
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Result & Logout Links */
+li a, a {
+    display: inline-block;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+    font-weight: 500;
+    box-shadow: 0 2px 10px rgba(16, 185, 129, 0.2);
+    text-align: center;
+    margin: 0 auto;
+}
+
+li a:hover, a:hover {
+    background: #2563eb;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    .instructions {
+        padding: 1.25rem;
+    }
+
+    button[type="submit"], li a, a {
+        width: 100%;
+        font-size: 1rem;
+        padding: 0.75rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Center container for links below the form */
+.extra-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+/* .list button links reused from your existing button style */
+.list {
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+    font-weight: 500;
+    box-shadow: 0 2px 10px rgba(16, 185, 129, 0.2);
+    text-align: center;
+    display: inline-block;
+}
+.list:hover {
+    background: #059669;
+}

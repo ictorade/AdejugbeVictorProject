@@ -1,0 +1,71 @@
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f9fafb;
+            padding: 2rem;
+            color: #1f2937;
+        }
+
+        h2 {
+            margin-top: 2rem;
+            color: #1e3a8a;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            background-color: white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #3b82f6;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f5f9;
+        }
+
+        tr:hover {
+            background-color: #e0f2fe;
+        }
+
+        p {
+            font-size: 1rem;
+            margin: 0.3rem 0;
+        }
+
+        .pass {
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        .fail {
+            color: #ef4444;
+            font-weight: bold;
+        }
+
+        .summary {
+            margin-top: 1.5rem;
+            padding: 1rem;
+            background-color: #fef3c7;
+            border-left: 5px solid #f59e0b;
+            border-radius: 6px;
+        }
+
+        @media (max-width: 768px) {
+            th, td {
+                padding: 10px;
+                font-size: 0.9rem;
+            }
+        }
